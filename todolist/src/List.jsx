@@ -1,4 +1,11 @@
 import React, { useEffect, useState } from "react";
+import {
+  collection,
+  addDoc,
+  getDocs,
+  deleteDoc,
+  doc,
+} from "firebase/firestore";
 
 function List() {
   const [task, setTask] = useState("");
